@@ -27,3 +27,7 @@ lucro_banho = int(banhos) * (valor_banho - custo_banho)
 print ("O nome do seu pet é: " + nome + " e a"
 " idade dele em anos de cachorro é: " + str(idade_pet))
 print ("O lucro com banhos por ano é: R$ " + str(lucro_banho))
+
+
+
+print ("hello, world!")
