@@ -1,0 +1,15 @@
+
+# Função para verificar se a matrícula é par ou ímpar
+def verificar_grupo(matricula):
+    if matricula % 2 == 0:
+        print("VOCÊ ESTÁ NO TIME AZUL")
+    else:
+        print("VOCÊ ESTÁ NO TIME AMARELO")
+
+
+# Solicita o número de matrícula ao aluno
+matricula = int(input("Digite seu número de matrícula: "))
+
+# Chama a função para identificar o grupo
+verificar_grupo(matricula)
+
