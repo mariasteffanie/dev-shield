@@ -1,0 +1,10 @@
+x = 0
+while x != 5:
+    print("o valor de x ainda não é 5")
+    x = x + 1
+
+    y = 1
+    while y != 5:
+        print("o valor de y ainda não é 5")
+        y = y + 1
+
